@@ -139,7 +139,7 @@ section[id] { scroll-margin-top: 4.5rem; }
 
 /* Simple pages (registry / rsvp) */
 .page { max-width: 720px; margin: 0 auto; padding: clamp(3rem, 8vw, 6rem) 1.25rem; text-align: center; }
-.page h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 300; letter-spacing: 0.16em; margin-bottom: 1.5rem; }
+.page h2 { font-size: clamp(2rem, 5vw, 3rem); font-weight: 300; letter-spacing: 0.16em; margin-bottom: 1.5rem; }
 .page p { margin-left: auto; margin-right: auto; }
 .button {
   display: inline-block; margin-top: 1.5rem; padding: 0.9rem 2rem;
